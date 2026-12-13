@@ -4,7 +4,9 @@
   <img width="300" alt="VaultCuisine Logo" src="images/vaultcuisine_icon.png" />
 </p>
 
-An Android application that converts printed and handwritten recipe cards into editable, structured data. Text recognition runs locally on device by default. Cloud AI structuring is opt-in, requires a user-provided API key, and transmits compressed, EXIF-stripped images only after explicit consent. NOTE: this github version represents an early build of Vault Cuisine. I will leave it here as an archived version. It will not be maintained. The Google playstore version will hold the latest up-to-date version.
+An Android application that converts printed and handwritten recipe cards into editable, structured data. Text recognition runs locally on device by default. Cloud AI structuring is opt-in, requires a user-provided API key, and transmits compressed, EXIF-stripped images only after explicit consent. 
+
+NOTE: this github version represents an early build of Vault Cuisine. I will leave it here as an archived version. It will not be maintained. The Google playstore version will hold the latest up-to-date version.
 
 ## 🎉 Now Available on Google Play
 
